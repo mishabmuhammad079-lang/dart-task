@@ -9,5 +9,6 @@ void main(){
         print("Grade:C");
     }else{
       print("Garde :D  Fail");
+      
     }
 }
